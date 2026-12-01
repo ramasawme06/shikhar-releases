@@ -1,0 +1,1204 @@
+{
+ "version": 1,
+ "classes": {
+  "11": [
+   {
+    "id": "c11-ch01",
+    "class": 11,
+    "number": 1,
+    "title": "Units and Measurements",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch01.pdf",
+    "items": [
+     {
+      "n": "1.1",
+      "title": "Time period of a simple pendulum by dimensional analysis",
+      "core": false,
+      "page": 1,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch02",
+    "class": 11,
+    "number": 2,
+    "title": "Motion in a Straight Line",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch02.pdf",
+    "items": [
+     {
+      "n": "2.1",
+      "title": "v = u + at (graph and calculus)",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "2.2",
+      "title": "s = ut + ½at² (graph and calculus)",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "2.3",
+      "title": "v² = u² + 2as",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "2.4",
+      "title": "Distance covered in the nth second",
+      "core": false,
+      "page": 4,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch03",
+    "class": 11,
+    "number": 3,
+    "title": "Motion in a Plane",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch03.pdf",
+    "items": [
+     {
+      "n": "3.1",
+      "title": "Resultant of two vectors: magnitude and direction",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "3.2",
+      "title": "Equation of the path of a projectile",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "3.3",
+      "title": "Time of flight, maximum height and range of a projectile",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "3.4",
+      "title": "Centripetal acceleration in uniform circular motion",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch04",
+    "class": 11,
+    "number": 4,
+    "title": "Laws of Motion",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch04.pdf",
+    "items": [
+     {
+      "n": "4.1",
+      "title": "Newton's second law, F = ma, from momentum",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "4.2",
+      "title": "Impulse-momentum theorem",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "4.3",
+      "title": "Conservation of linear momentum",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "4.4",
+      "title": "Recoil velocity of a gun",
+      "core": false,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "4.5",
+      "title": "Angle of repose and angle of friction",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "4.6",
+      "title": "Acceleration of a body on a rough inclined plane",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "4.7",
+      "title": "Maximum safe speed on a level circular road",
+      "core": true,
+      "page": 7,
+      "pages": 1
+     },
+     {
+      "n": "4.8",
+      "title": "Safe speed on a banked road",
+      "core": true,
+      "page": 8,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch05",
+    "class": 11,
+    "number": 5,
+    "title": "Work, Energy and Power",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch05.pdf",
+    "items": [
+     {
+      "n": "5.1",
+      "title": "Work-energy theorem (constant and variable force)",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "5.2",
+      "title": "Kinetic energy and momentum",
+      "core": false,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "5.3",
+      "title": "Potential energy of a spring",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "5.4",
+      "title": "Conservation of mechanical energy: a freely falling body",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "5.5",
+      "title": "Motion in a vertical circle",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "5.6",
+      "title": "Elastic collision in one dimension",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "5.7",
+      "title": "Perfectly inelastic collision",
+      "core": true,
+      "page": 7,
+      "pages": 1
+     },
+     {
+      "n": "5.8",
+      "title": "Power as the product of force and velocity",
+      "core": false,
+      "page": 8,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch06",
+    "class": 11,
+    "number": 6,
+    "title": "System of Particles and Rotational Motion",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch06.pdf",
+    "items": [
+     {
+      "n": "6.1",
+      "title": "Centre of mass of two particles, and its motion",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "6.2",
+      "title": "Centre of mass of a uniform rod",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "6.3",
+      "title": "Torque and angular momentum of a particle",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "6.4",
+      "title": "Conservation of angular momentum",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "6.5",
+      "title": "Angular momentum and torque of a rigid body",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "6.6",
+      "title": "Kinetic energy of rotation",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "6.7",
+      "title": "Equilibrium of a rigid body: the principle of moments",
+      "core": true,
+      "page": 7,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch07",
+    "class": 11,
+    "number": 7,
+    "title": "Gravitation",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch07.pdf",
+    "items": [
+     {
+      "n": "7.1",
+      "title": "Kepler's second law from angular momentum",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "7.2",
+      "title": "Kepler's third law of periods",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "7.3",
+      "title": "Acceleration due to gravity at a height h",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "7.4",
+      "title": "Acceleration due to gravity at a depth d",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "7.5",
+      "title": "Gravitational potential energy and potential",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "7.6",
+      "title": "Escape speed",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "7.7",
+      "title": "Orbital speed and time period of a satellite",
+      "core": true,
+      "page": 7,
+      "pages": 1
+     },
+     {
+      "n": "7.8",
+      "title": "Energy of an orbiting satellite",
+      "core": true,
+      "page": 8,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch08",
+    "class": 11,
+    "number": 8,
+    "title": "Mechanical Properties of Solids",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch08.pdf",
+    "items": [
+     {
+      "n": "8.1",
+      "title": "Elastic potential energy stored in a stretched wire",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch09",
+    "class": 11,
+    "number": 9,
+    "title": "Mechanical Properties of Fluids",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch09.pdf",
+    "items": [
+     {
+      "n": "9.1",
+      "title": "Variation of pressure with depth",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "9.2",
+      "title": "Hydraulic lift (Pascal's law)",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "9.3",
+      "title": "Equation of continuity",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "9.4",
+      "title": "Bernoulli's theorem",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "9.5",
+      "title": "Torricelli's law (speed of efflux)",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "9.6",
+      "title": "Terminal velocity (Stokes' law)",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "9.7",
+      "title": "Surface energy and surface tension",
+      "core": true,
+      "page": 7,
+      "pages": 1
+     },
+     {
+      "n": "9.8",
+      "title": "Excess pressure inside a drop and a bubble",
+      "core": true,
+      "page": 8,
+      "pages": 1
+     },
+     {
+      "n": "9.9",
+      "title": "Rise of a liquid in a capillary tube",
+      "core": true,
+      "page": 9,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch10",
+    "class": 11,
+    "number": 10,
+    "title": "Thermal Properties of Matter",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch10.pdf",
+    "items": [
+     {
+      "n": "10.1",
+      "title": "Relation between the coefficients of expansion",
+      "core": false,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "10.2",
+      "title": "Rate of heat flow through a rod (conduction)",
+      "core": false,
+      "page": 2,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch11",
+    "class": 11,
+    "number": 11,
+    "title": "Thermodynamics",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch11.pdf",
+    "items": [
+     {
+      "n": "11.1",
+      "title": "Work done by a gas: isobaric and isochoric processes",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "11.2",
+      "title": "Work done in an isothermal process",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "11.3",
+      "title": "Adiabatic process and the work done",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "11.4",
+      "title": "Relation between the two molar specific heats (Mayer)",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch12",
+    "class": 11,
+    "number": 12,
+    "title": "Kinetic Theory",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch12.pdf",
+    "items": [
+     {
+      "n": "12.1",
+      "title": "Pressure exerted by an ideal gas",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "12.2",
+      "title": "Kinetic meaning of temperature; rms speed",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "12.3",
+      "title": "Specific heats of gases by the law of equipartition",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "12.4",
+      "title": "Mean free path",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "12.5",
+      "title": "Work done in compressing a gas",
+      "core": false,
+      "page": 5,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch13",
+    "class": 11,
+    "number": 13,
+    "title": "Oscillations",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch13.pdf",
+    "items": [
+     {
+      "n": "13.1",
+      "title": "SHM from uniform circular motion",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "13.2",
+      "title": "Time period of a loaded spring",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "13.3",
+      "title": "Energy in simple harmonic motion",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "13.4",
+      "title": "Time period of a simple pendulum",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c11-ch14",
+    "class": 11,
+    "number": 14,
+    "title": "Waves",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c11-ch14.pdf",
+    "items": [
+     {
+      "n": "14.1",
+      "title": "Displacement relation of a progressive wave",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "14.2",
+      "title": "Speed of a transverse wave on a stretched string",
+      "core": false,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "14.3",
+      "title": "Standing waves by superposition",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "14.4",
+      "title": "Normal modes of a stretched string",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "14.5",
+      "title": "Normal modes of open and closed organ pipes",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "14.6",
+      "title": "Beats: the beat frequency",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     }
+    ]
+   }
+  ],
+  "12": [
+   {
+    "id": "c12-ch01",
+    "class": 12,
+    "number": 1,
+    "title": "Electric Charges and Fields",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch01.pdf",
+    "items": [
+     {
+      "n": "1.1",
+      "title": "Electric field of a dipole: axial line",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "1.2",
+      "title": "Electric field of a dipole: equatorial line",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "1.3",
+      "title": "Torque on a dipole in a uniform electric field",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "1.4",
+      "title": "Field due to an infinitely long charged wire (Gauss)",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "1.5",
+      "title": "Field due to an infinite plane sheet (Gauss)",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "1.6",
+      "title": "Field due to a uniformly charged thin spherical shell",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch02",
+    "class": 12,
+    "number": 2,
+    "title": "Electrostatic Potential and Capacitance",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch02.pdf",
+    "items": [
+     {
+      "n": "2.1",
+      "title": "Potential due to a point charge",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "2.2",
+      "title": "Potential due to an electric dipole",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "2.3",
+      "title": "Potential energy of two point charges",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "2.4",
+      "title": "Potential energy of a dipole in a uniform field",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "2.5",
+      "title": "Capacitance of a parallel plate capacitor",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "2.6",
+      "title": "Capacitance with a dielectric slab",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "2.7",
+      "title": "Capacitors in series and in parallel",
+      "core": true,
+      "page": 7,
+      "pages": 2
+     }
+    ]
+   },
+   {
+    "id": "c12-ch03",
+    "class": 12,
+    "number": 3,
+    "title": "Current Electricity",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch03.pdf",
+    "items": [
+     {
+      "n": "3.1",
+      "title": "Drift velocity and the current in a conductor",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "3.2",
+      "title": "Ohm's law from drift: resistivity and mobility",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "3.3",
+      "title": "Resistors in series and in parallel",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "3.4",
+      "title": "Cells in series and in parallel",
+      "core": true,
+      "page": 4,
+      "pages": 2
+     },
+     {
+      "n": "3.5",
+      "title": "Terminal voltage and internal resistance of a cell",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "3.6",
+      "title": "Wheatstone bridge: the balance condition",
+      "core": true,
+      "page": 7,
+      "pages": 1
+     },
+     {
+      "n": "3.7",
+      "title": "Electrical power and the heating effect",
+      "core": false,
+      "page": 8,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch04",
+    "class": 12,
+    "number": 4,
+    "title": "Moving Charges and Magnetism",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch04.pdf",
+    "items": [
+     {
+      "n": "4.1",
+      "title": "A charged particle in a uniform magnetic field",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "4.2",
+      "title": "Magnetic field on the axis of a circular current loop",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "4.3",
+      "title": "Magnetic field of a long straight wire (Ampere)",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "4.4",
+      "title": "Force on a current-carrying conductor in a field",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "4.5",
+      "title": "Force between two parallel current-carrying wires",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "4.6",
+      "title": "Torque on a current loop in a uniform field",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "4.7",
+      "title": "Current loop as a magnetic dipole; revolving electron",
+      "core": true,
+      "page": 7,
+      "pages": 1
+     },
+     {
+      "n": "4.8",
+      "title": "Moving coil galvanometer: current sensitivity",
+      "core": true,
+      "page": 8,
+      "pages": 1
+     },
+     {
+      "n": "4.9",
+      "title": "Galvanometer into an ammeter and a voltmeter",
+      "core": true,
+      "page": 9,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch05",
+    "class": 12,
+    "number": 5,
+    "title": "Magnetism and Matter",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch05.pdf",
+    "items": [
+     {
+      "n": "5.1",
+      "title": "Relative permeability and susceptibility",
+      "core": false,
+      "page": 1,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch06",
+    "class": 12,
+    "number": 6,
+    "title": "Electromagnetic Induction",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch06.pdf",
+    "items": [
+     {
+      "n": "6.1",
+      "title": "Motional emf and the energy conservation behind it",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "6.2",
+      "title": "Self-inductance of a long solenoid",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "6.3",
+      "title": "Mutual inductance of two coaxial solenoids",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "6.4",
+      "title": "Energy stored in an inductor",
+      "core": false,
+      "page": 4,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch07",
+    "class": 12,
+    "number": 7,
+    "title": "Alternating Current",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch07.pdf",
+    "items": [
+     {
+      "n": "7.1",
+      "title": "AC through a resistor",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "7.2",
+      "title": "AC through an inductor: inductive reactance",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "7.3",
+      "title": "AC through a capacitor: capacitive reactance",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "7.4",
+      "title": "Series LCR circuit: impedance and phase (phasors)",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "7.5",
+      "title": "Resonance in a series LCR circuit",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "7.6",
+      "title": "Power in an AC circuit: power factor, wattless current",
+      "core": true,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "7.7",
+      "title": "RMS value of alternating current",
+      "core": true,
+      "page": 7,
+      "pages": 1
+     },
+     {
+      "n": "7.8",
+      "title": "AC generator: the emf",
+      "core": true,
+      "page": 8,
+      "pages": 1
+     },
+     {
+      "n": "7.9",
+      "title": "Transformer: turns ratio and currents",
+      "core": true,
+      "page": 9,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch08",
+    "class": 12,
+    "number": 8,
+    "title": "Electromagnetic Waves",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch08.pdf",
+    "items": [
+     {
+      "n": "8.1",
+      "title": "Displacement current",
+      "core": false,
+      "page": 1,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch09",
+    "class": 12,
+    "number": 9,
+    "title": "Ray Optics and Optical Instruments",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch09.pdf",
+    "items": [
+     {
+      "n": "9.1",
+      "title": "Mirror formula and f = R/2",
+      "core": true,
+      "page": 1,
+      "pages": 2
+     },
+     {
+      "n": "9.2",
+      "title": "Total internal reflection: the critical angle",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "9.3",
+      "title": "Refraction at a single spherical surface",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "9.4",
+      "title": "Lens maker's formula and the thin lens formula",
+      "core": true,
+      "page": 5,
+      "pages": 1
+     },
+     {
+      "n": "9.5",
+      "title": "Magnification and power of a lens",
+      "core": false,
+      "page": 6,
+      "pages": 1
+     },
+     {
+      "n": "9.6",
+      "title": "Two thin lenses in contact",
+      "core": true,
+      "page": 7,
+      "pages": 1
+     },
+     {
+      "n": "9.7",
+      "title": "Refraction through a prism",
+      "core": true,
+      "page": 8,
+      "pages": 1
+     },
+     {
+      "n": "9.8",
+      "title": "Compound microscope: magnifying power",
+      "core": true,
+      "page": 9,
+      "pages": 1
+     },
+     {
+      "n": "9.9",
+      "title": "Astronomical telescope: magnifying power",
+      "core": true,
+      "page": 10,
+      "pages": 1
+     },
+     {
+      "n": "9.10",
+      "title": "Apparent depth (refraction at a plane surface)",
+      "core": false,
+      "page": 11,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch10",
+    "class": 12,
+    "number": 10,
+    "title": "Wave Optics",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch10.pdf",
+    "items": [
+     {
+      "n": "10.1",
+      "title": "Law of reflection by Huygens' principle",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "10.2",
+      "title": "Law of refraction (Snell's law) by Huygens' principle",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch11",
+    "class": 12,
+    "number": 11,
+    "title": "Dual Nature of Radiation and Matter",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch11.pdf",
+    "items": [
+     {
+      "n": "11.1",
+      "title": "Einstein's photoelectric equation and the stopping potential",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "11.2",
+      "title": "Momentum of a photon",
+      "core": false,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "11.3",
+      "title": "de Broglie wavelength of an accelerated electron",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch12",
+    "class": 12,
+    "number": 12,
+    "title": "Atoms",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch12.pdf",
+    "items": [
+     {
+      "n": "12.1",
+      "title": "Distance of closest approach (Rutherford scattering)",
+      "core": false,
+      "page": 1,
+      "pages": 1
+     },
+     {
+      "n": "12.2",
+      "title": "Bohr model: radius of the nth orbit",
+      "core": true,
+      "page": 2,
+      "pages": 1
+     },
+     {
+      "n": "12.3",
+      "title": "Bohr model: speed of the electron in the nth orbit",
+      "core": true,
+      "page": 3,
+      "pages": 1
+     },
+     {
+      "n": "12.4",
+      "title": "Bohr model: energy of the electron in the nth orbit",
+      "core": true,
+      "page": 4,
+      "pages": 1
+     },
+     {
+      "n": "12.5",
+      "title": "Wavelengths of the hydrogen spectrum (Rydberg formula)",
+      "core": false,
+      "page": 5,
+      "pages": 1
+     }
+    ]
+   },
+   {
+    "id": "c12-ch13",
+    "class": 12,
+    "number": 13,
+    "title": "Nuclei",
+    "pdf": "https://raw.githubusercontent.com/ramasawme06/shikhar-releases/master/derivations/c12-ch13.pdf",
+    "items": [
+     {
+      "n": "13.1",
+      "title": "Nuclear density does not depend on the mass number",
+      "core": true,
+      "page": 1,
+      "pages": 1
+     }
+    ]
+   }
+  ]
+ }
+}
